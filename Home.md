@@ -15,4 +15,4 @@ Then install VS Code in your system and create a new directory where you are goi
 Refer the screenshot to download the extension.
 ![Screenshot (47)](https://github.com/Santhosh-kumar15/7376212CB145-GoLang-1Credit/assets/95619713/1199b930-fc0e-40e5-a48e-debd45c763d8)
 
-After all the installation process, create a folder named 'hello'  
+After all the installation process, create a folder named 'hello' and create file 'main.go' to execute a simple Go program to print 'Hello World!'.
